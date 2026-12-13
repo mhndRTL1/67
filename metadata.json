@@ -1,0 +1,6 @@
+{
+  "name": "تحكم لايف — TikTok LIVE Studio Bridge",
+  "description": "لوحة تحكم جوال سريعة لبثوث تيك توك المباشرة عبر Restream لتبديل وضع تعليقات نادي المعجبين ومتابعة الشات لحظياً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
